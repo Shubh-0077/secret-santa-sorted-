@@ -9,7 +9,7 @@
 ![Amazon DynamoDB](https://img.shields.io/badge/Amazon-DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-> **Live Demo:** https://secret-santa-sorted-yek2qh.amplify.app · **Video Demo (3 min):** [Watch on YouTube](YOUR_YOUTUBE_DEMO_URL) · **Hackathon:** WeMakeDevs × AWS Builder Center Winter Hacks 2026 (`Team cold start`)
+> **Live Demo:** https://secret-santa-sorted-yek2qh.amplify.app · **Video Demo (3 min):** [Watch on YouTube](https://youtu.be/esP6dlHqDcc) · **Hackathon:** WeMakeDevs × AWS Builder Center Winter Hacks 2026 (`Team cold start`)
 
 Most Secret Santa apps break the moment one person drops out after the draw. You end up resetting the entire group, leaking pairings in spreadsheets, and ruining the surprise.
 
