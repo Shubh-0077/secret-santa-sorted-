@@ -178,8 +178,8 @@ Built for **WeMakeDevs × AWS Builder Center Winter Hacks 2026** (December 17–
 | Member | Ownership |
 | :--- | :--- |
 | **Shubham Malkar** (`Shubh-0077`) | Team lead, AWS Amplify deployment, cloud architecture, and integration |
-| **Tina** (`tinaparia-21`) | Frontend UI/UX, Git workflow, API integration, and CORS setup |
-| **Manav**(`sleepy555`) | Serverless backend logic, matching & dropout-recovery engine |
+| **Tina Paria** (`tinaparia-21`) | Frontend UI/UX, Git workflow, API integration, and CORS setup |
+| **Manav Rami**(`sleepy555`) | Serverless backend logic, matching & dropout-recovery engine |
 
 ---
 
