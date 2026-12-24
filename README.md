@@ -15,7 +15,7 @@ Most Secret Santa apps break the moment one person drops out after the draw. You
 
 **Secret Santa, Sorted** is a 100% serverless gift-exchange web app that runs the entire event: room creation, exclusion rules, private wishlists, spoiler-free matching, and **blind late-dropout reassignment**, with zero servers to manage or spoilers for the organizer.
 
-![Secret Santa, Sorted Homepage](./docs/homepage.png)
+<img width="1190" height="803" alt="homepage" src="https://github.com/user-attachments/assets/967c32f8-8d37-4a3c-b46e-45123eb0e087" />
 
 ---
 
